@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-12-10)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`bd3ae68`](https://github.com/stdlib-js/stdlib/commit/bd3ae68bb37093e5b001053458431c42e5fea000) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/stdev` [(#17115)](https://github.com/stdlib-js/stdlib/pull/17115) _(by Razeen Shaheed)_
 -   [`149f728`](https://github.com/stdlib-js/stdlib/commit/149f7284bbb48ff1ad602454dc39d366bb7ac6be) - **test:** migrate `stats/base/dists/erlang/stdev` to ULP-based assertions [(#14439)](https://github.com/stdlib-js/stdlib/pull/14439) _(by Athan Reines)_
 -   [`f38e8a7`](https://github.com/stdlib-js/stdlib/commit/f38e8a7b433e0e9888eb57c83f4374073089ad85) - **docs:** clean-up parameters in Julia fixtures scripts _(by Philipp Burckhardt)_
 
@@ -25,10 +26,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Razeen Shaheed
 
 </section>
 
